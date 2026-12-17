@@ -2,60 +2,51 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Results summary</title>
+  <link rel="icon" href="assets/icons/favicon-32x32 (2).png">
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/style-guide.md">
-  <link rel="stylesheet" href="assets/fonts/">
-  
-  <title>Frontend Mentor | Results summary component</title>
-
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
 </head>
 <body>
- <article class="zaciatok">
-  
-  <h1 class="nadpis">Your Result</h1>
+  <main class="card">
 
-  <section class="kruh">
-    <h2 class="vysledok">76</h2>
-   <h3 class="of">of 100</h3>
-</section>
+    <section class="result">
+      <h1>Your Result</h1>
+      <div class="circle">
+        <strong>76</strong>
+        <span>of 100</span>
+      </div>
+      <h2>Great</h2>
+      <p>You scored higher than 65% of the people who have taken these tests.</p>
+    </section>
 
-<section class="poznamka">
-  <h1>Great</h1>
-  <p>You scored higher than 65% of the people who have taken these tests.</p>
-</section>
+    <section class="summary">
+      <h2>Summary</h2>
+      <ul>
+        <li class="reaction">
+          <img src="assets/icons/icon-reaction.svg" alt="">
+          Reaction
+          <span><b>80</b> / 100</span>
+        </li>
+        <li class="memory">
+          <img src="assets/icons/icon-memory (1).svg" alt="">
+          Memory
+          <span><b>92</b> / 100</span>
+        </li>
+        <li class="verbal">
+          <img src="assets/icons/icon-verbal.svg" alt="">
+          Verbal
+          <span><b>61</b> / 100</span>
+        </li>
+        <li class="visual">
+          <img src="assets/icons/icon-visual (1).svg" alt="">
+          Visual
+          <span><b>72</b> / 100</span>
+        </li>
+      </ul>
+      <button type="button">Continue</button>
+    </section>
 
-</article>
-  
-  
-  <section class="zhodnotenie"> 
-    <h1>Summary</h1>
-
-  Reaction
-  80 / 100
-
-  Memory
-  92 / 100
-
-  Verbal
-  61 / 100
-
-  Visual
-  72 / 100
-
-  Continue</section>
- 
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
+  </main>
 </body>
 </html>
